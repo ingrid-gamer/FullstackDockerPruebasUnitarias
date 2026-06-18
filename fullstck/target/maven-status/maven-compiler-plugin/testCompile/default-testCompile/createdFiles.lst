@@ -1,0 +1,5 @@
+com\example\resenasmix\service\UsuarioServiceTest.class
+com\example\resenasmix\service\FreeToGameServiceTest.class
+com\example\resenasmix\service\ResenaServiceTest.class
+com\example\resenasmix\ResenasmixApplicationTests.class
+com\example\resenasmix\service\VideojuegoServiceTest.class
